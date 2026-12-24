@@ -1,0 +1,94 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4d6dc;
+    display: flex;
+    flex-direction: column;
+}
+.img1 {
+    display: flex;
+    background-color: #720002;
+    align-self: center;
+    justify-content: center;
+    align-items: center;
+    height: max-content;
+    width: fit-content;
+    border-radius: 10px;
+    position: relative;
+    top: 2vh;
+    gap: 12px;
+    padding: 12px;
+}
+.img1 img {
+    flex: 0 0 65%;
+    max-width: 200px;
+    border-radius: 10px;
+}
+.txt {
+    background-color: #720002;
+    color: aliceblue;
+    align-self: center;
+    align-items: center;
+    height: fit-content;
+    max-width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    top: 5vh;
+}
+.txt h2 {
+    font-family: 'Cinzel', serif;
+}
+.txt2 {
+    background-color: #720002;
+    color: aliceblue;
+    align-self: center;
+    height: fit-content;
+    max-width: 300px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+    top: 15vh;
+}
+.img2 {
+    display: inline-block;
+    cursor: pointer;
+    align-self: center;
+    position: relative;
+    top: 20vh;
+
+}
+.img2 img {
+    width: 320px;
+    height: 200px;
+    object-fit: cover;
+    content: url("baixados.jfif");
+}
+.img2 input:checked + .im {
+    content: url("cachorro\ salsicha\ feliz.jfif");
+}
+.g{
+    background-color: #f4d6dc;
+    height: 300px;
+    width: 600px;
+    position: absolute;
+    top: 192vh;
+}
+.botao {
+    width: 45%;
+    max-width: 600px;
+    min-width: 24px;
+    height: auto;
+    box-sizing: border-box;
+    border-radius: 18%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    align-self: center;
+    display: flex;
+    position: relative;
+    top: 10vh;
+    background-color: #720002;
+}

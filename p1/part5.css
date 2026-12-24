@@ -1,0 +1,51 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4d6dc;
+    display: flex;
+    flex-direction: column;
+}
+.txt1 {
+    background-color: #720002;
+    color: aliceblue;
+    height: fit-content;
+    max-width: 500px;
+    border-radius: 10px;
+    align-self: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 2vh;
+}
+.txt2 {
+    background-color: #720002;
+    color: aliceblue;
+    height: fit-content;
+    max-width: 300px;
+    border-radius: 10px;
+    align-self: center;
+    justify-content: center;
+    text-align: center;
+    position: relative;
+    top: 8vh;
+}
+.i {
+    display: flex;
+    background-color: #720002;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: max-content;
+    width: fit-content;
+    top: 16vh;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+}
+.i img {
+    flex: 0 0 65%;
+    max-width: 300px;
+}

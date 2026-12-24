@@ -1,0 +1,68 @@
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400..900&family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f4d6dc;
+    display: flex;
+    flex-direction: column;
+}
+.tst {
+    display: flex;
+    background-color: #720002;
+    align-self: center;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: max-content;
+    width: fit-content;
+    top: 5vh;
+    gap: 12px;
+    padding: 12px;
+    border-radius: 10px;
+}
+.tst img {
+    flex: 0 0 65%;
+    max-width: 300px;
+    aspect-ratio: 4/3;
+}
+.txt1 {
+    display: flex;
+    background-color: #720002;
+    color: aliceblue;
+    align-self: center;
+    justify-content: center;
+    max-width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    top: 10vh;
+}
+.txt2 {
+    display: flex;
+    background-color: #720002;
+    color: aliceblue;
+    align-self: center;
+    justify-content: center;
+    max-width: 300px;
+    text-align: center;
+    border-radius: 10px;
+    position: relative;
+    top: 14vh;
+}
+.botao {
+    width: 45%;
+    max-width: 600px;
+    min-width: 24px;
+    height: auto;
+    box-sizing: border-box;
+    border-radius: 18%;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    align-self: center;
+    display: flex;
+    position: relative;
+    top: 20vh;
+    background-color: #720002;
+}
